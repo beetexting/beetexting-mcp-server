@@ -8,39 +8,5 @@
   "icon": "./assets/icon.png",
   "privacyPolicyUrl": "https://beetexting.com/privacy-policy/",
   "termsOfServiceUrl": "https://beetexting.com/terms-of-service/",
-  "supportUrl": "https://beetexting.com/texting-customer-service/",
-  "commands": {
-    "user": {
-      "description": "Manage Beetexting users (invite, edit, reinvite, delete)",
-      "content": "Read ${CLAUDE_PLUGIN_ROOT}/skills/beetexting/SKILL.md and follow its ground rules and Changing Data steps. Help only with users (agents) and roles: find/list with find_records and list_records (entity_type agent or role), create_agent, edit_agent, reinvite_agent, delete_agent. Confirm before any change."
-    },
-    "numbers": {
-      "description": "Manage Beetexting phone lines (departments) and test inbound",
-      "content": "Read ${CLAUDE_PLUGIN_ROOT}/skills/beetexting/SKILL.md and follow its ground rules and Changing Data steps. Help only with phone lines (departments) and sites lookup: find/list department or site, create_new_department, edit_department, delete_department, and simulate_inbound_message when testing a line. Confirm before any change. Number porting is not available."
-    },
-    "tags": {
-      "description": "Manage Beetexting tags and contacts on tags",
-      "content": "Read ${CLAUDE_PLUGIN_ROOT}/skills/beetexting/SKILL.md and follow its ground rules and Changing Data steps. Help only with tags: find/list tag or contact, create_tag, edit_tag, delete_tag, add_contacts_to_tag, remove_contacts_from_tag, update_tag_sites. Resolve contact IDs before tagging. Confirm before any change."
-    },
-    "templates": {
-      "description": "Manage Beetexting message templates",
-      "content": "Read ${CLAUDE_PLUGIN_ROOT}/skills/beetexting/SKILL.md and follow its ground rules and Changing Data steps. Help only with templates: find/list template, create_template, edit_template, delete_template. Ask personal vs shared scope. Confirm before any change."
-    },
-    "broadcasts": {
-      "description": "Manage Beetexting broadcasts (send now or scheduled)",
-      "content": "Read ${CLAUDE_PLUGIN_ROOT}/skills/beetexting/SKILL.md and follow its ground rules and Changing Data steps. Help only with broadcasts: find/list broadcast, create_broadcast, edit_broadcast, delete_broadcast, plus get_current_datetime or calculate_future_timestamp for schedules. send_now is required. Confirm before any send or delete; sends cannot be recalled."
-    },
-    "automations": {
-      "description": "Manage Beetexting automations",
-      "content": "Read ${CLAUDE_PLUGIN_ROOT}/skills/beetexting/SKILL.md and follow its ground rules and Changing Data steps. Help only with automations: find/list automation, create_automation, edit_automation, delete_automation (one ID at a time). Ask Active or Inactive explicitly. Confirm before any change. Verify actual_active_status and case_approved after create/edit."
-    },
-    "consent": {
-      "description": "Manage Beetexting consent settings",
-      "content": "Read ${CLAUDE_PLUGIN_ROOT}/skills/beetexting/SKILL.md and follow its ground rules and Changing Data steps. Help only with consent: get_org_consent_settings, get_contact_consent_restriction_type, find_records for custom_consent, update_org_consent_restriction, create_custom_consent, update_custom_consent, delete_custom_consent. This is configuration guidance, not legal advice. Confirm before any change."
-    },
-    "account-lookup": {
-      "description": "Look up or list Beetexting account records",
-      "content": "Read ${CLAUDE_PLUGIN_ROOT}/skills/beetexting/SKILL.md and follow its Reading Data rules. Help only with lookup: find_records, list_records, get_my_profile, get_app_guide, get_current_datetime, calculate_future_timestamp. Do not create, edit, delete, or send."
-    }
-  }
+  "supportUrl": "https://beetexting.com/texting-customer-service/"
 }
