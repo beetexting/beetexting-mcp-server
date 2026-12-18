@@ -9,7 +9,7 @@ Before anything is created, changed, deleted, or sent, Claude shows you exactly 
 1. Add the plugin in Claude.
 2. Open the plugin's Connectors tab and connect Beetexting. Sign in with your Beetexting account when asked.
 3. Ask Claude what you need in plain language, for example "Show me my broadcasts" or "Create a tag called New Leads".
-4. Or use a slash command for one area: `/beetexting:user`, `/beetexting:numbers`, `/beetexting:tags`, `/beetexting:templates`, `/beetexting:broadcasts`, `/beetexting:automations`, `/beetexting:consent`, `/beetexting:account-lookup` (or `/beetexting:beetexting` for the full skill).
+4. Or use a slash command for one area : `/beetexting:user`, `/beetexting:numbers`, `/beetexting:tags`, `/beetexting:templates`, `/beetexting:broadcasts`, `/beetexting:automations`, `/beetexting:consent`, `/beetexting:account-lookup` (or `/beetexting:beetexting` for the full skill).
 
 ## Data
 
