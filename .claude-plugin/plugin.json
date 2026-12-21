@@ -1,11 +1,14 @@
 {
   "name": "beetexting",
   "displayName": "Beetexting",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Manage your Beetexting business texting account from Claude, where every team member texts under their own sender identity. Ask in plain language to manage users and phone lines, tags, templates, broadcasts (sent now or scheduled), automations, and consent settings, and to look up contacts and other account records. Every change runs under your own Beetexting permissions, and Claude confirms it with you first.",
-  "author": { "name": "Technocentra Group Inc., DBA Beetexting", "url": "https://beetexting.com" },
+  "author": {
+    "name": "Technocentra Group Inc., DBA Beetexting",
+    "url": "https://beetexting.com"
+  },
   "license": "LicenseRef-Beetexting-Proprietary",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://beetexting.com/privacy-policy/",
   "termsOfServiceUrl": "https://beetexting.com/terms-of-service/",
   "supportUrl": "https://beetexting.com/texting-customer-service/"
